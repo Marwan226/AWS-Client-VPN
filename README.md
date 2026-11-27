@@ -141,7 +141,7 @@ An authorization rule allows VPN clients to reach the lab VPC (destination `10.5
 The downloaded client configuration was imported into the AWS VPN Client together with the client certificate and key.
 
 <p align="center">
-  <img src="images/aws-vpn-client-connected.jpg" alt="AWS VPN Client showing all profiles connected and the GBG-VPN profile connected" width="60%">
+  <img src="images/aws-vpn-client-connected.png" alt="AWS VPN Client showing all profiles connected and the GBG-VPN profile connected" width="60%">
 </p>
 
 *Figure 9: AWS VPN Client shows all profiles connected; the visible profile is labeled `GBG-VPN`.*
