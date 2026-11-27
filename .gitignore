@@ -1,0 +1,11 @@
+# Never commit VPN material
+*.ovpn
+*.key
+*.crt
+*.csr
+*.pem
+*.req
+pki/
+easyrsa*/
+EasyRSA*/
+client-config*
