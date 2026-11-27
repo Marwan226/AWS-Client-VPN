@@ -138,15 +138,15 @@ An authorization rule allows VPN clients to reach the lab VPC (destination `10.5
 
 ## 4. Client connection test
 
-The downloaded client configuration was imported into the AWS VPN Client as the profile `client-vpn`, together with the client certificate and key.
+The downloaded client configuration was imported into the AWS VPN Client together with the client certificate and key.
 
 <p align="center">
-  <img src="images/vpn-client-add-profile.png" alt="Adding the client-vpn profile" width="60%">
+  <img src="images/aws-vpn-client-connected.jpg" alt="AWS VPN Client showing all profiles connected and the GBG-VPN profile connected" width="60%">
 </p>
 
-*Figure 9: Adding the `client-vpn` profile in AWS VPN Client.*
+*Figure 9: AWS VPN Client shows all profiles connected; the visible profile is labeled `GBG-VPN`.*
 
-Connecting with the `client-vpn` profile completes successfully, and the client reaches the Connected state.
+The Windows client reached the Connected state.
 
 ## 5. Common issues and checks
 
@@ -163,7 +163,7 @@ Issues that can come up with this setup, and how to check each layer:
 
 ## 6. Verification
 
-The connection was established successfully from the Windows client with the `client-vpn` profile.
+The connection was established successfully from the Windows client.
 
 Ways to confirm a working Client VPN connection:
 
@@ -199,7 +199,7 @@ Test-NetConnection <private-ip> -Port 80
     ├── acm-server-cert.png
     ├── client-vpn-endpoint.png
     ├── authorization-rule.png
-    └── vpn-client-add-profile.png
+    └── aws-vpn-client-connected.jpg
 ```
 
 ## 9. Skills demonstrated
